@@ -1,11 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "0.1.8-beta.2",
+  "versionCode": 23,
+  "versionName": "0.1.8",
   "notas": [
-    "Ao vivo tenta reconectar por mais tempo quando o canal cai",
-    "Avisa quando o provedor recusa a conta ou a assinatura venceu"
+    "Novo catálogo de filmes e séries: uma obra por cartão, com as versões dentro",
+    "Explorar na Busca, com gêneros e coleções",
+    "Home mais enxuta, com atalhos de gênero",
+    "Corrigir identificação nos detalhes",
+    "Usuário e senha não ficam mais gravados fora das configurações cifradas"
   ],
-  "url": "https://github.com/eduardolavrinha/tvplayer-releases/releases/download/v0.1.8-beta.2/tvplayer.apk",
-  "sha256": "b72f7e4baad2e4697e7f7d9bbeda2ccbdf8e28644714ba65670437e54cf6587e",
-  "tamanho": 2954249
+  "url": "https://github.com/eduardolavrinha/tvplayer-releases/releases/download/v0.1.8/tvplayer.apk",
+  "sha256": "100dee41637b4ccd0cbdf62acc4ffcc3db5782c90dbbfa1d3a3bd21ff3b14312",
+  "tamanho": 3253071
 }
