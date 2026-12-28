@@ -1,14 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.8",
+  "versionCode": 24,
+  "versionName": "0.1.9",
   "notas": [
-    "Novo catálogo de filmes e séries: uma obra por cartão, com as versões dentro",
-    "Explorar na Busca, com gêneros e coleções",
-    "Home mais enxuta, com atalhos de gênero",
-    "Corrigir identificação nos detalhes",
-    "Usuário e senha não ficam mais gravados fora das configurações cifradas"
+    "Navegação pelo elenco: OK num ator mostra os títulos dele no catálogo",
+    "Classificação indicativa nos detalhes e no banner",
+    "Logins salvos em cartões, sem digitar de novo",
+    "Mudo só do app nos controles do player",
+    "Progresso, Minha lista e favoritos religados quando o provedor troca os números"
   ],
-  "url": "https://github.com/eduardolavrinha/tvplayer-releases/releases/download/v0.1.8/tvplayer.apk",
-  "sha256": "100dee41637b4ccd0cbdf62acc4ffcc3db5782c90dbbfa1d3a3bd21ff3b14312",
-  "tamanho": 3253071
+  "url": "https://github.com/eduardolavrinha/tvplayer-releases/releases/download/v0.1.9/tvplayer.apk",
+  "sha256": "a575356dcf7874ffe307eac711b6644937488f317392b7ea5dc7b25d7f39594d",
+  "tamanho": 3337267
 }
